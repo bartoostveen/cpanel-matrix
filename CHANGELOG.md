@@ -4,6 +4,14 @@ Simple Matrix webhook handler for cPanel notifications.
 
 <!-- towncrier release notes start -->
 
+# cpanel-matrix 1.0.7 (1980-01-01)
+
+## Misc
+
+- Updated all dependencies
+- Updated go to 1.27.5 (SECURITY)
+
+
 # cpanel-matrix 1.0.6 (1980-01-01)
 
 ## Misc
