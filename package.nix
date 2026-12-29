@@ -9,7 +9,7 @@ buildGoModule (finalAttrs: {
 
   src = ./.;
 
-  vendorHash = "sha256-CUkvoDBVfiBC2T1fDPe4wM30cLi+CkJvAA+BK9d1PGs=";
+  vendorHash = "sha256-XhCz35gZe3q2k5FnD/r1ShhbWhptQEdxpd7ZbgbAzGI=";
 
   meta = {
     description = "Simple Matrix webhook handler for cPanel notifications";
