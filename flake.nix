@@ -37,6 +37,8 @@
             programs.gofmt.enable = true;
           };
 
+          checks = { inherit (self'.packages) default; };
+
           packages = {
             default = pkgs.callPackage ./package.nix {
               inherit
